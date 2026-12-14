@@ -13220,11 +13220,11 @@
       }
     ],
     "primaryAssignee": "Jaya Kumar",
-    "description": "We need to invoke the attribution pipeline at the end of ETL pipeline to automate the whole process",
+    "description": "We need to invoke the attribution pipeline at the end of ETL pipeline to automate the whole process which will resolve the issue of stale data showing up in the dashboard some times",
     "completed": false,
     "completedAt": null,
     "createdAt": "2026-07-15T11:26:56.256Z",
-    "updatedAt": "2026-10-29T18:12:36.986Z",
+    "updatedAt": "2026-12-14T12:50:26.770Z",
     "dueOn": null,
     "tags": [],
     "customFields": [
